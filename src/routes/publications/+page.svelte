@@ -10,6 +10,17 @@
 
 <svelte:head>
 	<title>Publications — Oskar Holmström</title>
+	<meta
+		name="description"
+		content="Research publications by Oskar Holmström on machine learning, multi-agent systems, and robotics."
+	/>
+	<meta property="og:title" content="Publications — Oskar Holmström" />
+	<meta
+		property="og:description"
+		content="Research publications by Oskar Holmström on machine learning, multi-agent systems, and robotics."
+	/>
+	<meta property="og:url" content="https://holmstrom.se/publications/" />
+	<meta property="og:type" content="website" />
 </svelte:head>
 
 <h1>Publications</h1>

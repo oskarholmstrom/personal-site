@@ -26,3 +26,11 @@ export interface BlogPostMeta {
 	published: boolean;
 	slug: string;
 }
+
+export type Mode = 'default' | 'terminal';
+
+export interface ModeInfo {
+	id: Mode;
+	label: string;
+	description: string;
+}

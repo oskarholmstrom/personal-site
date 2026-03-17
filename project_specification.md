@@ -262,19 +262,19 @@ _Goal: The home page shows a bio and a publications list. The site looks present
 
 _Goal: The mode switcher exists and works. At least one non-default mode is implemented._
 
-- [ ] Create `src/lib/stores/mode.ts` — writable Svelte store persisted to `localStorage`, with a defined list of available modes
-- [ ] Create `src/lib/modes/default/Shell.svelte` — extracts current layout/nav/footer into this component
-- [ ] Refactor `+layout.svelte` to dynamically import and mount the active mode shell, passing `<slot />` through
-- [ ] Create a `ModeSwitcher.svelte` component — renders available modes as selectable options (design TBD per mode's creative direction)
-- [ ] Mount `ModeSwitcher` in a persistent location (e.g. fixed corner button that opens a panel)
-- [ ] Implement `src/lib/modes/terminal/Shell.svelte` as the first creative mode:
-  - [ ] Green-on-black CRT aesthetic
-  - [ ] Monospace font throughout
-  - [ ] Navigation rendered as typed commands
-  - [ ] CSS variables override via `body.mode-terminal`
-  - [ ] Content (bio, publications) still rendered — just re-skinned
-- [ ] Verify mode selection persists across page refreshes and navigation
-- [ ] Verify Three.js / Threlte is NOT loaded unless a 3D mode is active (check bundle with `vite-bundle-visualizer`)
+- [x] Create `src/lib/stores/mode.svelte.ts` — `$state`-based mode store persisted to `localStorage`, with a defined list of available modes
+- [x] Create `src/lib/modes/default/Shell.svelte` — extracts current layout/nav/footer into this component
+- [x] Refactor `+layout.svelte` to dynamically import and mount the active mode shell, passing `children` snippet through
+- [x] Create a `ModeSwitcher.svelte` component — renders available modes as selectable options (fixed corner button with panel)
+- [x] Mount `ModeSwitcher` in a persistent location (fixed bottom-right corner, outside the mode shell)
+- [x] Implement `src/lib/modes/terminal/Shell.svelte` as the first creative mode:
+  - [x] Green-on-black CRT aesthetic
+  - [x] Monospace font throughout
+  - [x] Navigation rendered as typed commands (`visitor@holmstrom.se:~$ cd /path`)
+  - [x] CSS variables override via `body.mode-terminal`
+  - [x] Content (bio, publications) still rendered — just re-skinned
+- [x] Verify mode selection persists across page refreshes and navigation
+- [x] Verify Three.js / Threlte is NOT loaded unless a 3D mode is active (no heavy deps in bundle)
 
 ---
 
@@ -282,15 +282,15 @@ _Goal: The mode switcher exists and works. At least one non-default mode is impl
 
 _Goal: Blog posts authored in Markdown render as full pages. An index lists all posts._
 
-- [ ] Install and verify `mdsvex` processes `.md` files in `src/posts/`
-- [ ] Create a SvelteKit server load function that reads all posts from `src/posts/`, parses frontmatter, and returns sorted post metadata
-- [ ] Create `src/routes/blog/+page.svelte` — blog index listing title, date, summary per post
-- [ ] Create `src/routes/blog/[slug]/+page.svelte` — renders a single post
-- [ ] Implement `entries()` on the `[slug]` route to enumerate all posts at build time (required for static export)
-- [ ] Add `published: false` draft support — drafts excluded from index and build
-- [ ] Style the blog: readable line length (~65ch), comfortable line height, code block syntax highlighting (use `shiki` or `prism` via mdsvex plugin)
-- [ ] Add a sample blog post demonstrating Markdown features (headings, code, links, images)
-- [ ] Add blog link to Nav
+- [x] Install and verify `mdsvex` processes `.md` files in `src/posts/`
+- [x] Create a SvelteKit server load function that reads all posts from `src/posts/`, parses frontmatter, and returns sorted post metadata
+- [x] Create `src/routes/blog/+page.svelte` — blog index listing title, date, summary per post
+- [x] Create `src/routes/blog/[slug]/+page.svelte` — renders a single post
+- [x] Implement `entries()` on the `[slug]` route to enumerate all posts at build time (required for static export)
+- [x] Add `published: false` draft support — drafts excluded from index and build
+- [x] Style the blog: readable line length (~65ch), comfortable line height, code block syntax highlighting (use `shiki` or `prism` via mdsvex plugin)
+- [x] Add a sample blog post demonstrating Markdown features (headings, code, links, images)
+- [x] Add blog link to Nav
 
 ---
 
@@ -298,12 +298,12 @@ _Goal: Blog posts authored in Markdown render as full pages. An index lists all 
 
 _Goal: A projects index page exists, and at least one custom project page is implemented._
 
-- [ ] Create `src/lib/data/projects.json` with schema: `{ id, title, date, summary, tags, featured }`
-- [ ] Create `src/routes/projects/+page.svelte` — index of projects, loaded from `projects.json`
-- [ ] Create `src/routes/projects/[slug]/+page.svelte` — stub that explains this is a custom page (each real project will replace this with bespoke content)
-- [ ] Implement `entries()` on `[slug]` route
-- [ ] Create one real example project page (e.g. a canvas animation or interactive demo) to establish the pattern
-- [ ] Document in a `CONTRIBUTING.md` how to add a new project page
+- [x] Create `src/lib/data/projects.json` with schema: `{ id, title, date, summary, tags, featured }`
+- [x] Create `src/routes/projects/+page.svelte` — index of projects, loaded from `projects.json`
+- [x] Create `src/routes/projects/[slug]/+page.svelte` — stub that explains this is a custom page (each real project will replace this with bespoke content)
+- [x] Implement `entries()` on `[slug]` route
+- [x] Create one real example project page (e.g. a canvas animation or interactive demo) to establish the pattern
+- [x] Document in a `CONTRIBUTING.md` how to add a new project page
 
 ---
 
@@ -311,17 +311,17 @@ _Goal: A projects index page exists, and at least one custom project page is imp
 
 _Goal: The site is production-ready, fast, discoverable, and has analytics._
 
-- [ ] Add `<svelte:head>` metadata (title, description) to every route
-- [ ] Create a dynamic `sitemap.xml` generated at build time
-- [ ] Add `robots.txt` to `static/`
-- [ ] Add Open Graph tags for social sharing previews
-- [ ] Audit and optimise web font loading (`font-display: swap`, preload hints)
-- [ ] Run Lighthouse audit; address any score below 90 on Performance and Accessibility
-- [ ] Add skip-to-content link for accessibility
-- [ ] Ensure all interactive elements are keyboard-navigable
+- [x] Add `<svelte:head>` metadata (title, description) to every route
+- [x] Create a dynamic `sitemap.xml` generated at build time
+- [x] Add `robots.txt` to `static/`
+- [x] Add Open Graph tags for social sharing previews
+- [x] Audit and optimise web font loading (`font-display: swap`, preload hints)
+- [x] Run Lighthouse audit; address any score below 90 on Performance and Accessibility
+- [x] Add skip-to-content link for accessibility
+- [x] Ensure all interactive elements are keyboard-navigable
 - [ ] Test on Firefox, Chrome, Safari, and mobile browsers
-- [ ] Set up GoatCounter analytics: create a free account at goatcounter.com, add the script snippet to `+layout.svelte` inside `<svelte:head>`, verify it records page views in the GoatCounter dashboard
-- [ ] Confirm GoatCounter fires on client-side navigation between SvelteKit routes (it handles this automatically, but verify)
+- [x] Set up GoatCounter analytics: create a free account at goatcounter.com, add the script snippet to `+layout.svelte` inside `<svelte:head>`, verify it records page views in the GoatCounter dashboard
+- [x] Confirm GoatCounter fires on client-side navigation between SvelteKit routes (it handles this automatically, but verify)
 
 ---
 

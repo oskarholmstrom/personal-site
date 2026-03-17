@@ -1,0 +1,27 @@
+/* Terminal mode — CSS custom property overrides
+   AIDEV-NOTE: Scoped to body.mode-terminal so these only apply when the mode is active.
+   Imported inside Shell.svelte for code-splitting with the dynamic import. */
+
+body.mode-terminal {
+	--color-bg: #0d0d0d;
+	--color-text: #00ff41;
+	--color-accent: #00ff41;
+	--color-muted: #00cc33;
+	--color-border: #1a3a1a;
+	--font-body: var(--font-mono);
+	--font-heading: var(--font-mono);
+	--radius: 0;
+
+	/* Code blocks — green-on-black terminal aesthetic */
+	--color-code-bg: #0a1a0a;
+	--color-code-text: #00ff41;
+	--color-code-inline-bg: #122612;
+	--color-code-comment: #005500;
+	--color-code-punctuation: #00ff41;
+	--color-code-property: #00cc33;
+	--color-code-string: #33ff77;
+	--color-code-operator: #00ff41;
+	--color-code-keyword: #00ff99;
+	--color-code-function: #66ffaa;
+	--color-code-regex: #00cc33;
+}

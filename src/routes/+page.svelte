@@ -15,6 +15,13 @@
 		name="description"
 		content="Personal website of Oskar Holmström — researcher and developer working on machine learning, multi-agent systems, and robotics."
 	/>
+	<meta property="og:title" content="Oskar Holmström — Researcher & Developer" />
+	<meta
+		property="og:description"
+		content="Personal website of Oskar Holmström — researcher and developer working on machine learning, multi-agent systems, and robotics."
+	/>
+	<meta property="og:url" content="https://holmstrom.se/" />
+	<meta property="og:type" content="website" />
 </svelte:head>
 
 <div class="page">

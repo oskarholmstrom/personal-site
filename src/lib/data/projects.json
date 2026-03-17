@@ -1,0 +1,18 @@
+[
+	{
+		"id": "particle-garden",
+		"title": "Particle Garden",
+		"date": "2026-02-15",
+		"summary": "An interactive canvas animation where particles bloom and swirl in response to cursor movement, creating emergent organic patterns.",
+		"tags": ["canvas", "generative", "interactive"],
+		"featured": true
+	},
+	{
+		"id": "placeholder-project",
+		"title": "Placeholder Project",
+		"date": "2026-01-10",
+		"summary": "A placeholder entry demonstrating the project page stub for projects without custom content yet.",
+		"tags": ["demo"],
+		"featured": false
+	}
+]

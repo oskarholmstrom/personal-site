@@ -28,6 +28,19 @@
 	--spacing-7: 3rem;
 	--spacing-8: 4rem;
 
+	/* Code blocks */
+	--color-code-bg: #1e1e1e;
+	--color-code-text: #d4d4d4;
+	--color-code-inline-bg: var(--color-border);
+	--color-code-comment: #6a9955;
+	--color-code-punctuation: #d4d4d4;
+	--color-code-property: #b5cea8;
+	--color-code-string: #ce9178;
+	--color-code-operator: #d4d4d4;
+	--color-code-keyword: #569cd6;
+	--color-code-function: #dcdcaa;
+	--color-code-regex: #d16969;
+
 	/* Layout */
 	--max-width: 48rem;
 	--radius: 0.375rem;
@@ -98,4 +111,72 @@ a:hover {
 code,
 pre {
 	font-family: var(--font-mono);
+}
+
+/* ============================================================
+   Prism Syntax Highlighting (VS Code Dark palette)
+   ============================================================
+   AIDEV-NOTE: mdsvex ships with Prism. These token styles apply
+   inside <pre> code blocks rendered from Markdown fenced blocks.
+   ============================================================ */
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: var(--color-code-comment);
+}
+
+.token.punctuation {
+	color: var(--color-code-punctuation);
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol {
+	color: var(--color-code-property);
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin {
+	color: var(--color-code-string);
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string {
+	color: var(--color-code-operator);
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+	color: var(--color-code-keyword);
+}
+
+.token.function,
+.token.class-name {
+	color: var(--color-code-function);
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+	color: var(--color-code-regex);
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+
+.token.italic {
+	font-style: italic;
 }
