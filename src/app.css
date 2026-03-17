@@ -1,0 +1,101 @@
+/* ============================================================
+   Design Tokens — CSS Custom Properties
+   ============================================================
+   AIDEV-NOTE: All visual values that could vary by mode must be tokens.
+   Modes override these via body.mode-[name] selectors.
+   ============================================================ */
+
+:root {
+	/* Colors */
+	--color-bg: #ffffff;
+	--color-text: #1a1a1a;
+	--color-accent: #2563eb;
+	--color-muted: #6b7280;
+	--color-border: #e5e7eb;
+
+	/* Typography */
+	--font-body: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+	/* Spacing (8px base unit) */
+	--spacing-1: 0.25rem;
+	--spacing-2: 0.5rem;
+	--spacing-3: 0.75rem;
+	--spacing-4: 1rem;
+	--spacing-5: 1.5rem;
+	--spacing-6: 2rem;
+	--spacing-7: 3rem;
+	--spacing-8: 4rem;
+
+	/* Layout */
+	--max-width: 48rem;
+	--radius: 0.375rem;
+}
+
+/* ============================================================
+   Resets
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+* {
+	margin: 0;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	background-color: var(--color-bg);
+	color: var(--color-text);
+	font-family: var(--font-body);
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+	font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	overflow-wrap: break-word;
+}
+
+a {
+	color: var(--color-accent);
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+code,
+pre {
+	font-family: var(--font-mono);
+}
