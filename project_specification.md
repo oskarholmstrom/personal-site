@@ -227,16 +227,16 @@ Claude Code should implement phases in order. Each phase is a discrete, shippabl
 
 _Goal: A working SvelteKit project that builds, runs locally, and can be deployed to Loopia._
 
-- [ ] Initialise SvelteKit project with `bunx sv create` (TypeScript, ESLint, Prettier, select Bun as package manager)
-- [ ] Install and configure `@sveltejs/adapter-static`
-- [ ] Configure `svelte.config.js` with `adapter-static`, `prerender: true`, and `trailingSlash: 'always'` (required for Loopia's static hosting)
-- [ ] Install `mdsvex` and wire it into `svelte.config.js`
-- [ ] Create `app.css` with CSS custom property token definitions (colors, typography, spacing)
-- [ ] Create root `+layout.svelte` importing `app.css` and rendering a basic `<slot />`
-- [ ] Create `deploy.sh` with FTP upload command (placeholder credentials)
-- [ ] Verify `bun run build` produces a valid `build/` directory
-- [ ] Add `.gitignore` (node_modules, build, .env)
-- [ ] Commit initial working skeleton
+- [x] Initialise SvelteKit project with `bunx sv create` (TypeScript, ESLint, Prettier, select Bun as package manager)
+- [x] Install and configure `@sveltejs/adapter-static`
+- [x] Configure `svelte.config.js` with `adapter-static`, `prerender: true`, and `trailingSlash: 'always'` (required for Loopia's static hosting)
+- [x] Install `mdsvex` and wire it into `svelte.config.js`
+- [x] Create `app.css` with CSS custom property token definitions (colors, typography, spacing)
+- [x] Create root `+layout.svelte` importing `app.css` and rendering a basic `<slot />`
+- [x] Create `deploy.sh` with FTP upload command (placeholder credentials)
+- [x] Verify `bun run build` produces a valid `build/` directory
+- [x] Add `.gitignore` (node_modules, build, .env)
+- [x] Commit initial working skeleton
 
 ---
 
@@ -244,17 +244,17 @@ _Goal: A working SvelteKit project that builds, runs locally, and can be deploye
 
 _Goal: The home page shows a bio and a publications list. The site looks presentable._
 
-- [ ] Create `src/lib/data/publications.json` with 2–3 placeholder entries covering the full data schema
-- [ ] Create `PublicationCard.svelte` component rendering title, authors, venue, year, and a link
-- [ ] Create `src/routes/+page.svelte` with two sections: Bio and Publications
-- [ ] Bio section: short text, photo placeholder
-- [ ] Publications section: loads and renders `publications.json`, sorted by year descending
-- [ ] Create `Nav.svelte` with links to Home, Publications, Projects, Blog
-- [ ] Create `Footer.svelte` with name and optional links
-- [ ] Wire Nav and Footer into `+layout.svelte`
-- [ ] Apply base styles: readable typography, comfortable spacing, responsive layout (mobile-first)
-- [ ] Create `/publications` route that shows the full publications list (the home page shows a preview)
-- [ ] Verify all pages pre-render cleanly with `bun run build`
+- [x] Create `src/lib/data/publications.json` with 2–3 placeholder entries covering the full data schema
+- [x] Create `PublicationCard.svelte` component rendering title, authors, venue, year, and a link
+- [x] Create `src/routes/+page.svelte` with two sections: Bio and Publications
+- [x] Bio section: short text, photo placeholder
+- [x] Publications section: loads and renders `publications.json`, sorted by year descending
+- [x] Create `Nav.svelte` with links to Home, Publications, Projects, Blog
+- [x] Create `Footer.svelte` with name and optional links
+- [x] Wire Nav and Footer into `+layout.svelte`
+- [x] Apply base styles: readable typography, comfortable spacing, responsive layout (mobile-first)
+- [x] Create `/publications` route that shows the full publications list (the home page shows a preview)
+- [x] Verify all pages pre-render cleanly with `bun run build`
 
 ---
 

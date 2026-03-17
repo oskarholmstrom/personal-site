@@ -1,0 +1,32 @@
+[
+	{
+		"id": "holmstrom-2025-example-a",
+		"title": "Towards Robust Multi-Agent Coordination in Dynamic Environments",
+		"authors": ["O. Holmström", "A. Researcher", "B. Collaborator"],
+		"venue": "International Conference on Machine Learning (ICML)",
+		"year": 2025,
+		"url": "https://arxiv.org/abs/0000.00000",
+		"abstract": "We present a novel approach to multi-agent coordination that maintains robust performance under distributional shift.",
+		"tags": ["multi-agent systems", "reinforcement learning"]
+	},
+	{
+		"id": "holmstrom-2024-example-b",
+		"title": "Efficient Representation Learning for Sequential Decision Making",
+		"authors": ["O. Holmström", "C. Advisor"],
+		"venue": "Neural Information Processing Systems (NeurIPS)",
+		"year": 2024,
+		"url": "https://arxiv.org/abs/0000.00001",
+		"abstract": "This paper investigates compact state representations that accelerate policy learning in high-dimensional observation spaces.",
+		"tags": ["representation learning", "reinforcement learning"]
+	},
+	{
+		"id": "holmstrom-2024-example-c",
+		"title": "A Survey of Sim-to-Real Transfer Methods for Robotic Manipulation",
+		"authors": ["O. Holmström", "D. Student", "C. Advisor"],
+		"venue": "IEEE Robotics and Automation Letters (RA-L)",
+		"year": 2024,
+		"url": "https://arxiv.org/abs/0000.00002",
+		"abstract": "We systematically review techniques for transferring manipulation policies from simulation to physical robots.",
+		"tags": ["robotics", "sim-to-real", "survey"]
+	}
+]

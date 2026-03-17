@@ -24,6 +24,10 @@ export default ts.config(
 			parserOptions: {
 				parser: ts.parser
 			}
+		},
+		rules: {
+			// AIDEV-NOTE: Disabled — site is deployed at root with no base path, so resolve() adds no value
+			'svelte/no-navigation-without-resolve': 'off'
 		}
 	},
 	{
